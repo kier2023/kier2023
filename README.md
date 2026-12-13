@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00A3FF&width=435&lines=☕+Currently+debugging+life;🧩+Building+Serenity;💭+Turning+chaos+into+code)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00A3FF&width=435&lines=☕+Currently+debugging+life;🧩+Building+Serenity)](https://git.io/typing-svg)
 
 ### Kieron Skelton  
 > Software Engineer • Founder & Lead Developer of [The Serenity Project](https://serenitycentral.cloud/)
