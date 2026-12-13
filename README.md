@@ -22,3 +22,17 @@ I don't care. Github pisses me off. You checking my profile pisses me off.
 I code. What else do you want to know? 
 
 *(and to the algorithm that thinks repositories measure worth — you can go fuck yourself.)*
+
+### Gitshame
+I got so fucking bored of GitHub's obsession with developer statistics that I built [GitShame](https://github.com/kier2023/gitshame), a CLI that investigates your Git history and tells you exactly how shit you are at software development.
+
+Naturally, I subjected myself to prosecution.
+
+[![My Certificate of Professional Disgrace](./gitshame-profile.svg)](https://github.com/kier2023/gitshame)
+
+Fancy having your own professional shortcomings dragged through the mud?
+
+```bash
+npm install -g @kier7744/gitshame
+gitshame --github
+```
