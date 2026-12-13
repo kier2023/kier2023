@@ -20,8 +20,7 @@ Here are some ideas to get you started:
 
 I don't care. Github pisses me off. You checking my profile pisses me off. 
 I code. What else do you want to know? 
-
-*(and to the algorithm that thinks repositories measure worth — you can go fuck yourself.)*
+*(Fuck off.)*
 
 ### Gitshame
 I got so fucking bored of GitHub's obsession with developer statistics that I built [GitShame](https://github.com/kier2023/gitshame), a CLI that investigates your Git history and tells you exactly how shit you are at software development.
