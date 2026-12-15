@@ -35,3 +35,18 @@ Fancy having your own professional shortcomings dragged through the mud?
 npm install -g @kier7744/gitshame
 gitshame --github
 ```
+
+### Microbial
+
+Having grown increasingly disappointed with intelligent life, I decided to create my own.
+
+[Microbial](https://github.com/kier2023/Microbial) is an autonomous artificial life simulation where organisms compete for resources, reproduce, mutate, evolve and inevitably die.
+
+No scripted evolution. No population balancing. No divine intervention. If they all die, that's their fucking problem.
+
+[![Microbial — Life finds its own way](./microbial-profile.svg)](https://kier2023.github.io/Microbial/)
+
+- [Observe your own ecosystem](https://kier2023.github.io/Microbial/)
+- [Investigate the source code](https://github.com/kier2023/Microbial)
+
+Finally, a population I don't have to manage.
